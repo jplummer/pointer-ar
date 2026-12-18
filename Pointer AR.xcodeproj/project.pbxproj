@@ -352,7 +352,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Pointer AR";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
-				INFOPLIST_KEY_NSCameraUsageDescription = "Pointer AR shows the camera behind the arrow so you can see the scene you are pointing through.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Pointer AR shows the camera view behind the arrow so you can see the scene you are pointing through.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pointer AR uses your location to compute directions toward the selected ground or sky target.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_BackgroundColor = LaunchBackground;
@@ -492,7 +492,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Pointer AR";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
-				INFOPLIST_KEY_NSCameraUsageDescription = "Pointer AR shows the camera behind the arrow so you can see the scene you are pointing through.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Pointer AR shows the camera view behind the arrow so you can see the scene you are pointing through.";
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pointer AR uses your location to compute directions toward the selected ground or sky target.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_BackgroundColor = LaunchBackground;
